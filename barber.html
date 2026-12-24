@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Corner Cut Barbers | Houston Barbershop</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Corner Cut Barbers | Houston Barbershop">
+<meta property="og:description" content="Demo website for a Houston barbershop, with prices and online booking.">
+<meta name="description" content="Demo website for a Houston barbershop, with prices and online booking.">
+<meta name="claude:search" content="Demo website for a fictional Houston barbershop called Corner Cut Barbers. Visitors see haircut and shave prices, meet the barbers, check opening hours, and use a booking form to pick a service and time. Bold black, white, bright blue and barber-pole red design, built as a portfolio sample for local business sites.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFFFF;--ink:#101010;--muted:#55595E;--line:#DEDFE0;--black:#0A0A0A;--blue:#1E5BD8;--red:#E4322B;--soft:#F1F2F4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161718;--ink:#F3F4F5;--muted:#A3A9AF;--line:#2D3033;--soft:#1F2123;--blue:#5B8CF0}}
+:root[data-theme="dark"]{--bg:#161718;--ink:#F3F4F5;--muted:#A3A9AF;--line:#2D3033;--soft:#1F2123;--blue:#5B8CF0}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Barlow,system-ui,sans-serif;padding-bottom:72px}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:700;line-height:1;margin:0}
+.pole{height:14px;background:repeating-linear-gradient(-45deg,#E4322B 0 14px,#fff 14px 28px,#1E5BD8 28px 42px,#fff 42px 56px)}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font:700 26px/1 "Barlow Condensed",sans-serif;letter-spacing:.02em}
+.top a{font-weight:600;text-decoration:none;background:var(--black);color:#fff;padding:9px 16px;border-radius:999px;font-size:15px}
+.hero{padding:30px 0 56px}
+h1{font-size:clamp(64px,17vw,148px);letter-spacing:-.01em}
+.lede{font-size:20px;max-width:34ch;margin:20px 0 26px;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;font:700 22px/1 "Barlow Condensed",sans-serif;letter-spacing:.03em;padding:16px 26px;border-radius:4px;text-decoration:none;border:0;cursor:pointer}
+.btn.b{background:var(--blue);color:#fff}
+.btn.k{background:var(--black);color:#fff}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.dark{background:var(--black);color:#fff;padding:60px 0}
+h2.s{font-size:clamp(40px,8vw,68px);margin-bottom:26px}
+.price{display:flex;align-items:baseline;gap:14px;padding:15px 0;border-top:1px solid #34373A}
+.price strong{font:700 28px/1 "Barlow Condensed",sans-serif}
+.price i{flex:1;border-bottom:2px dotted #4A4E52;transform:translateY(-4px)}
+.price b{font:700 32px/1 "Barlow Condensed",sans-serif;color:#7FA6F5}
+.note{color:#B8BDC2;margin-top:18px}
+section.l{padding:60px 0}
+.crew{display:grid;gap:14px}
+.crew div{background:var(--soft);padding:22px;border-left:8px solid var(--red)}
+.crew div:nth-child(2){border-color:var(--blue)}
+.crew div:nth-child(3){border-color:var(--black)}
+.crew h3{font-size:34px}
+.crew p{margin:6px 0 0;color:var(--muted)}
+.info{display:grid;gap:30px}
+.info h3{font-size:30px;margin-bottom:8px}
+.info p{margin:0;color:var(--muted)}
+.book{background:var(--blue);padding:60px 0;color:#fff}
+form{background:var(--bg);color:var(--ink);padding:26px;border-radius:6px;max-width:520px}
+label{display:block;font-weight:600;font-size:15px;margin:12px 0 4px}
+input,select{width:100%;font:inherit;padding:12px;border:1.5px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}
+form button{margin-top:18px;width:100%}
+#ok{display:none;margin-top:14px;font-weight:600}
+footer{padding:32px 0;color:var(--muted);font-size:15px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--black);color:#fff;text-align:center;font:700 22px/1 "Barlow Condensed",sans-serif;letter-spacing:.03em;padding:18px 20px calc(18px + env(safe-area-inset-bottom,0px));text-decoration:none;z-index:5;border-top:4px solid var(--red)}
+@media(min-width:800px){
+.crew{grid-template-columns:repeat(3,1fr)}
+.info{grid-template-columns:repeat(3,1fr)}
+.bar{display:none}body{padding-bottom:0}
+}
+</style>
+</head>
+<body>
+<div class="pole"></div>
+<div class="wrap">
+<div class="top"><div class="logo">CORNER CUT BARBERS</div><a href="#book">Book a chair</a></div>
+<div class="hero">
+<h1>Walk in.<br>Walk out sharp.</h1>
+<p class="lede">Fades, tapers, beards and hot towel shaves in Houston. Walk-ins welcome, or book and skip the wait.</p>
+<div class="btns"><a class="btn b" href="#book">Book online</a><a class="btn k" href="tel:+17135550187">Call (713) 555-0187</a></div>
+</div>
+</div>
+<div class="pole"></div>
+
+<div class="dark">
+<div class="wrap">
+<h2 class="s">The menu</h2>
+<div class="price"><strong>Classic cut</strong><i></i><b>$30</b></div>
+<div class="price"><strong>Skin fade or taper</strong><i></i><b>$35</b></div>
+<div class="price"><strong>Cut and beard</strong><i></i><b>$50</b></div>
+<div class="price"><strong>Hot towel shave</strong><i></i><b>$35</b></div>
+<div class="price"><strong>Kids cut, under 12</strong><i></i><b>$22</b></div>
+<div class="price"><strong>Line-up only</strong><i></i><b>$15</b></div>
+<p class="note">Cash and cards accepted. Tips go straight to your barber.</p>
+</div>
+</div>
+
+<section class="l">
+<div class="wrap">
+<h2 class="s">Your barbers</h2>
+<div class="crew">
+<div><h3>Marcus</h3><p>Skin fades and tapers. Bring a photo and he’ll match it.</p></div>
+<div><h3>Dee</h3><p>Beard shaping and hot towel shaves. Takes his time on purpose.</p></div>
+<div><h3>Luis</h3><p>Classic cuts and kids. Gets squirmy five-year-olds to sit still.</p></div>
+</div>
+</div>
+</section>
+
+<section class="l" style="padding-top:0">
+<div class="wrap info">
+<div><h3>Hours</h3><p>Tuesday to Saturday, 9am to 7pm<br>Sunday, 10am to 4pm<br>Monday, closed</p></div>
+<div><h3>Find us</h3><p>Corner of 19th Street, Houston, TX<br>Free parking behind the shop</p></div>
+<div><h3>Walk-ins</h3><p>Always welcome. Booked clients go first, so book if you’re short on time.</p></div>
+</div>
+</section>
+
+<div class="book" id="book">
+<div class="wrap">
+<h2 class="s">Book your chair</h2>
+<form id="f">
+<label for="n">Your name</label><input id="n" autocomplete="name" required>
+<label for="p">Phone number</label><input id="p" type="tel" autocomplete="tel" required>
+<label for="s">Service</label>
+<select id="s"><option>Classic cut</option><option>Skin fade or taper</option><option>Cut and beard</option><option>Hot towel shave</option><option>Kids cut</option><option>Line-up only</option></select>
+<label for="d">Day</label>
+<select id="d"><option>Today</option><option>Tomorrow</option><option>This weekend</option></select>
+<label for="t">Time</label>
+<select id="t"><option>Morning</option><option>Afternoon</option><option>Evening</option></select>
+<button class="btn k" type="submit">Confirm my booking</button>
+<div id="ok" role="status">Thanks. This is a demo form, so nothing was booked.</div>
+</form>
+</div>
+</div>
+
+<footer><div class="wrap">Corner Cut Barbers, Houston, TX. Demo website with placeholder business details, designed by Rahim Royce at LeadReply.</div></footer>
+<a class="bar" href="#book">Book a chair</a>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';});
+</script>
+</body>
+</html>
